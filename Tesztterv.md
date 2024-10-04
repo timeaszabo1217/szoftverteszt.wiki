@@ -1,0 +1,1 @@
+https://okt.inf.szte.hu/tesztalap/gyakorlat/gyak02/#teszttervezes
