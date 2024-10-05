@@ -1,5 +1,5 @@
 https://okt.inf.szte.hu/tesztalap/gyakorlat/gyak02/#teszttervezes
-# Átnézendő, átírandó néhol, rátok bízom, felelőségekhez random írtam valamit
+Átnézendő, átírandó néhol, rátok bízom, felelőségekhez random írtam valamit
 
 # Tesztterv
 
