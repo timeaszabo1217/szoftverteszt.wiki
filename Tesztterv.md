@@ -140,14 +140,6 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ---
 
-## Ütemterv
-
-A projekt ütemezését az alábbi Gantt-diagram tartalmazza.
-
-![Gantt-diagram](link_a_diagramhoz_ha_lesz_idonk)
-
----
-
 ## Felelősségek kiosztása
 
 | **Név**         | **Felelősség**                                                                                               |
