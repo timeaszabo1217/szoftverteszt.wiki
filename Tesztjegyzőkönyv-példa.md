@@ -1,3 +1,6 @@
+---
+title: Tesztjegyzőkönyv PÉLDA
+---
 # Tesztjegyzőkönyv
 
 Az alábbi tesztdokumentum a `aps2019project/Duelers` projekt funkcióihoz készült. Felelőse: `Szabó Tímea` 
