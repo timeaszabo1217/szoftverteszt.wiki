@@ -158,9 +158,9 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ---
 
-## Ütemterv
+## Ütemterv (PÉLDA)
 
-[!image]("https://appfluence.com/productivity/wp-content/uploads/2021/07/Excel-Gantt-chart.png")
+![Gantt-diagram-for-example](uploads/b54830faf623133db0521dc97b697da4/Gantt-diagram-for-example.png)
 
 ## Felelősségek kiosztása
 
