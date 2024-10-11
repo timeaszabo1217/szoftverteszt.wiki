@@ -79,10 +79,10 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ### Kockázatcsökkentési lehetőségek:
 
-- A projekt különböző szakaszaiban folyamatosan figyelemmel kísérjük a felmerülő problémákat.  
-- Backup eszközt használunk meghibásodás esetére.  
-- Gyakori mentéseket készítünk.  
-- Gyakori meetingeket tartunk a félreértések elkerülése érdekében.
+- A projekt különböző szakaszaiban folyamatosan figyelemmel kísérjük a felmerülő problémákat
+- Backup eszközt használunk meghibásodás esetére
+- Gyakori mentéseket készítünk
+- Gyakori meetingeket tartunk a félreértések elkerülése érdekében
 
 ---
 
@@ -90,18 +90,18 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ### Tesztszintek
 
-- **Lefedettségi tesztelés:** modulszinten  
+- **Lefedettségi tesztelés:** modulszinten
 - **Performancia tesztelés:** rendszerteszt szinten
 
 ### Teszt típusok
 
-- **Lefedettségi tesztelés** (kódlefedettség elemzése)  
+- **Lefedettségi tesztelés** (kódlefedettség elemzése)
 - **Feketedoboz tesztelés** (performancia tesztelés)
 
 ### Teszttechnikák
 
-- **Lefedettségi tesztelés:** a forráskód lefedettségének vizsgálata alkalmas toolok segítségével.  
-- **Performancia tesztelés:** teljesítmény alapú tesztelés különböző szcenáriókkal.
+- **Lefedettségi tesztelés:** a forráskód lefedettségének vizsgálata alkalmas toolok segítségével
+- **Performancia tesztelés:** teljesítmény alapú tesztelés különböző szcenáriókkal
 
 ---
 
