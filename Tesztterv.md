@@ -158,6 +158,10 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ---
 
+## Ütemterv
+
+[!image]("https://appfluence.com/productivity/wp-content/uploads/2021/07/Excel-Gantt-chart.png")
+
 ## Felelősségek kiosztása
 
 | **Név**         | **Felelősség**                                                                                               |
