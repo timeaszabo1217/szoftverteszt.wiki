@@ -18,6 +18,7 @@
 | Verzió | Kiadás dátuma | Leírás                    |
 |--------|----------------|---------------------------|
 | 1.0    | 2024.10.10.    | A dokumentum kezdeti kiadása |
+| 1.1    | 2024.10.12.    | A dokumentum javított kiadása |
 
 ---
 
