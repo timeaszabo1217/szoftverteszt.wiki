@@ -59,6 +59,23 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ## Kockázatmenedzsment
 
+### Kockázatok azonosítása, megoldása
+
+| Kockázat                                    | Leírás                                                                                                                                                                                     | Valószínűség | Hatás  |
+|---------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------|--------|
+| Betegség                                  | Súlyosságtól függően hátráltatja vagy bizonyos esetekben teljes mértékben korlátozza a munkavégzőt, így az egész projektre kihatással van. Megoldás: a feladatok átcsoportosítása                         | nagy       | erős |
+| Kommunikációs fennakadás a csapattagokkal | A csapattagok között nem elégséges az információ áramlás, nem pontosan, esetleg késve vagy nem egyértelműen tájékoztatjuk egymást. Megoldás: még gyakoribb megbeszélések és ellenőrzések                 | kis        | erős |
+| ZH időszak                                | A csapattagok közül egy vagy több embernek is húzos hete van, amikor nem tud olyan szinten részt venni a projektben, mint egyébként. Megoldás: ha pár órát is, de igyekszünk foglalkozni a feladattal | nagy        | közepes |
+| Internet kimaradás                        | A csapaton belül lehetnek olyanok, akiknél gyakoribb az internet kimaradása. Megoldás: nagyobb kimaradás esetén publikus internettel rendelkező helyen dolgozunk                                          | kis        | elhanyagolható |
+| Egymás munkájának felülírása                        | A csapaton belül ha egyeztetés nélkül commitol egyszerre két ember például a projekttervbe, valamelyikőjük munkája elveszhet. Megoldás: kommunikációs felületen egyeztetés.                                         | nagy        | közepes |
+| Eltérés a terv és az elvégzett munka között                       | Ha valaki előre dolgozik, és időközben megváltozik a projektterv valamely részlete, a végzett munkája fölöslegessé válhat. Megoldás: Folyamatos kommunikáció, illetve a projektterv folyamatos követése, az előredolgozás. elkerülése                                      | kicsi        | közepes |
+| Utazás/Távollét                     | Ha valaki elutazik és nem tartózkodik a számítógépe közelében, elképzelhető, hogy egy mérföldkő határidejéig nem ér vissza, hogy elvégezze a munkáját. Megoldás: Előre tisztázni a tervezett távollétek időpontját, hogy a csapattagok ideiglenesen átvehessék az illető.feladatait.                                      | kicsi        | kicsi |
+| Hardvercsere                  | Abban az esetben, ha valaki a projektmunka ideje alatt cserél készüléket, lelassulhat a fejlesztés. Megoldás: Csere előtt ismertetni a szándékot, hogy a csapattagok ennek tudatában oszthassák be idejüket.                                      | kicsi        | kicsi |
+| Fejlesztői környezet problémái                  | A fejlesztői eszközök vagy környezet hibái miatt a fejlesztés leállhat. Megoldás: Alternatív fejlesztői környezetek kialakítása.                                 | kicsi        | kicsi |
+| Licencproblémák                 | Egyes használt szoftverek vagy kódok licencelési problémákat okozhatnak. Megoldás: Alapos áttekintés és az összeférhetetlen licencű szoftverek kizárása.                                 | kicsi        | kicsi |
+| Időegyeztetési problémák| Egyes tagoknak összeegyeztethetelen a naptára a többi csoporttag időbeosztásával. Megoldás: Szöveges formájú vagy online kommunikáció, jegyzetek készítése.   | közepes | kicsi |
+| Csapattagok kiesése| Egyes csapattagok esetleg kiesnek a projektből az egyetemi kötelezettségeik vagy más okok miatt. Megoldás: Rugalmas tervezés, az elfoglalt diákok beosztásának figyelembevétele.   | kicsi | erős |
+
 ### Kockázatcsökkentési lehetőségek:
 
 - A projekt különböző szakaszaiban folyamatosan figyelemmel kísérjük a felmerülő problémákat.  
@@ -89,10 +106,10 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ## Teszttermékek
 
-- A tesztterv  
-- Performancia teszteléshez tartozó szcenáriók  
-- Kérdőívek és válaszaik  
-- Lefedettségi elemzés szkópjaként választott feature set  
+- A tesztterv
+- Performancia teszteléshez tartozó szcenáriók  (min. 5)
+- Kérdőívek és válaszaik (min. 20)
+- Lefedettségi elemzés szkópjaként választott feature set (legalább 50%)
 - Kiemelt, elemzett teljesítményproblémákról szóló riport
 
 ---
@@ -107,7 +124,7 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ### Lefedettségi tesztelés kilépési feltételei:
 
-- Legalább 10, de lehetőleg több kielemzett szabálysértés vizsgálata.  
+- Elérendő legalább 50% lefedettség összeségében
 
 ### Performancia tesztelés belépési feltételei:
 
