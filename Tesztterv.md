@@ -97,9 +97,9 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 ## Teszttermékek
 
 - A tesztterv
-- Performancia teszteléshez tartozó szcenáriók  (min. 5)
-- Kérdőívek és válaszaik (min. 20)
-- Lefedettségi elemzés szkópjaként választott feature set (legalább 50%)
+- Performancia teszteléshez tartozó szcenáriók  (min. 5 darab)
+- Kérdőívek és válaszaik (min. 20 darab)
+- Lefedettségi elemzés szkópjaként választott feature set (legalább 50%-os lefedettség)
 - Kiemelt, elemzett teljesítményproblémákról szóló riport
 
 ---
@@ -114,7 +114,19 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ### Lefedettségi tesztelés kilépési feltételei:
 
-- Elérendő legalább 50% lefedettség összeségében
+- Elérendő legalább 50% lefedettség összeségében (legalább 15 teszt)
+
+Főbb tesztek (30-40%):
+- Játékmenet alaplogikája (körök kezelése, harcrendszer)
+- Hős képességek és tárgyak (működésük, hatásaik)
+- Győzelmi feltételek (nyerés és vesztés egyaránt)
+- AI viselkedés (ha van, döntéshozatal teszt)
+- Kritikus hibák (korábbi hibajelentések alapján, ha van)
+
+További tesztek (10-20%):
+- Felhasználói felület (UI, használhatósági szempontból fontos lehet)
+- Adatbázis-kezelés (ha elég kevés adat tárolása)
+- Hálózati funkciók (ha online fut)
 
 ### Performancia tesztelés belépési feltételei:
 
@@ -147,7 +159,29 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ---
 
-## Ütemterv (PÉLDA)
+## Ütemterv (PÉLDA kép)
+
+### Feladatok meghatározása
+
+#### 1. Mérföldkő
+- **1.1** GitLab felállítása  
+- **1.2** Tesztterv 1.0 verziójának elkészítése  
+- **1.3** Tesztterv 1.1 verziójának elkészítése (javított verzió)  
+- **1.4** Fő tesztterv véglegesítése  
+
+#### 2. Mérföldkő
+- **2.1** Tesztelési toolok felkutatása és beüzemelése  
+- **2.2** Teszt szcenáriók megalkotása  
+- **2.3** Teszt kérdések megírása  
+- **2.4** Lefedettségi tesztfutások logjainak kiértékelése  
+- **2.5** Performancia tesztfutások eredményeinek feldolgozása  
+- **2.6** Köztes riport elkészítése  
+
+#### 3. Mérföldkő
+- **3.1** Lefedettségi tesztfutások újbóli elemzése (ha szükséges)  
+- **3.2** Performancia tesztfutások újbóli elemzése (ha szükséges)  
+- **3.3** Lefedettségi és performancia tesztfutások eredményeinek végleges kiértékelése  
+- **3.4** Végső riport elkészítése  
 
 ![Gantt-példa_statikus_használhatósági_](uploads/bcb02787a077eb8ad7ea6b812227e80d/Gantt-példa_statikus_használhatósági_.png)
 
