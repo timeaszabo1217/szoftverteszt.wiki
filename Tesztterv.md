@@ -183,7 +183,7 @@ További tesztek (10-20%):
 - **3.3** Lefedettségi és performancia tesztfutások eredményeinek végleges kiértékelése  
 - **3.4** Végső riport elkészítése  
 
-![Gantt-példa_statikus_használhatósági_](uploads/bcb02787a077eb8ad7ea6b812227e80d/Gantt-példa_statikus_használhatósági_.png)
+![DuelystGG_Gantt_diagramm](uploads/016aff1563d37f43a478abad2faab989/DuelystGG_Gantt_diagramm.png)
 
 ## Felelősségek kiosztása
 
