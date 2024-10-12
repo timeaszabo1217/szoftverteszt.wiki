@@ -178,8 +178,8 @@ További tesztek (10-20%):
 - **2.6** Köztes riport elkészítése  
 
 #### 3. Mérföldkő
-- **3.1** Lefedettségi tesztfutások újbóli elemzése (ha szükséges)  
-- **3.2** Performancia tesztfutások újbóli elemzése (ha szükséges)  
+- **3.1** Lefedettségi tesztfutások újbóli elemzése
+- **3.2** Performancia tesztfutások újbóli elemzése  
 - **3.3** Lefedettségi és performancia tesztfutások eredményeinek végleges kiértékelése  
 - **3.4** Végső riport elkészítése  
 
