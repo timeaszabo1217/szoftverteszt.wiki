@@ -160,7 +160,7 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ## Ütemterv (PÉLDA)
 
-![Gantt-diagram-for-example](uploads/b54830faf623133db0521dc97b697da4/Gantt-diagram-for-example.png)
+![Gantt-példa_statikus_használhatósági_](uploads/bcb02787a077eb8ad7ea6b812227e80d/Gantt-példa_statikus_használhatósági_.png)
 
 ## Felelősségek kiosztása
 
