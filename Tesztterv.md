@@ -159,7 +159,7 @@ További tesztek (10-20%):
 
 ---
 
-## Ütemterv (PÉLDA kép)
+## Ütemterv
 
 ### Feladatok meghatározása
 
@@ -183,7 +183,7 @@ További tesztek (10-20%):
 - **3.3** Lefedettségi és performancia tesztfutások eredményeinek végleges kiértékelése  
 - **3.4** Végső riport elkészítése  
 
-![DuelystGG_Gantt_diagramm](uploads/016aff1563d37f43a478abad2faab989/DuelystGG_Gantt_diagramm.png)
+![DuelystGG_Gantt-diagram](uploads/d69e6377ce4d86015ace5845e171995d/DuelystGG_Gantt-diagram.png)
 
 ## Felelősségek kiosztása
 
