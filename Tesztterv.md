@@ -183,7 +183,7 @@ További tesztek (10-20%):
 - **3.3** Lefedettségi és performancia tesztfutások eredményeinek végleges kiértékelése  
 - **3.4** Végső riport elkészítése  
 
-![DuelystGG_Gantt-diagram](uploads/9885f3d259a4c7f7e5a14151c8f2abcd/DuelystGG_Gantt-diagram.png)
+![DuelystGG_Gantt-diagram](uploads/d867f8d9d95a14ebb23be8ae85f5e591/DuelystGG_Gantt-diagram.jpg)
 
 ## Felelősségek kiosztása
 
