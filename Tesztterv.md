@@ -149,13 +149,15 @@ További tesztek (10-20%):
 
 - Átlagos desktop (Windows/MacOS/Linux)  
 - Java környezet  
+- JMeter
 - Google Forms
 
 ### Lefedettségi teszteléshez szükséges eszközök:
 
 - Átlagos desktop (Windows/MacOS/Linux)  
 - Java környezet  
-- Eclipse vagy Jetbrains IDE vagy Visual Studio Code
+- Java környezet
+- JUnit
 
 ---
 
