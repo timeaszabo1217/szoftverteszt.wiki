@@ -1,5 +1,3 @@
-# Főbb tesztelendő területek a lefedettségi tesztelés során
-
 ## 1. Játékmenet logika
 A játékmenet logikája irányítja a körökre osztott játék alapvető működését, a harcrendszert, valamint a győzelem feltételeit. A játékmenet központi osztályai és metódusai:
 
