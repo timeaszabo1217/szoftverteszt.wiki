@@ -1,3 +1,6 @@
+---
+title: Főbb tesztelendő területek
+---
 Főbb tesztelendő területek a lefedettségi tesztelés során:
 
 Játékmenet logika: A körökre osztott játék alapvető szabályainak, a harcrendszer működésének és a győzelem feltételeinek tesztelése.
