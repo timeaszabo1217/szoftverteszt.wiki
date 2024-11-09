@@ -19,6 +19,7 @@
 |--------|----------------|---------------------------|
 | 1.0    | 2024.10.10.    | A dokumentum kezdeti kiadása |
 | 1.1    | 2024.10.12.    | A dokumentum javított kiadása |
+| 1.2    | 2024.11.10.    | A dokumentum javított kiadása |
 
 ---
 
@@ -36,8 +37,9 @@ A tesztelés célja a játék minőségének javítása, a hibák feltárása, v
 
 ## Feltételezések és korlátozások
 
-Azzal a feltételezéssel élünk, hogy az **Duelers** projekt release oldalán közzétett csomagok telepíthetők, működnek. A fejlesztő a működő kód mellett annak forráskódját is közzétette, valamint a README fájlban olvashatók a fordításhoz szükséges feltételek.  
-A tesztelés során csak a desktop verziót teszteljük, az Androidos és iOS felület nem kerül tesztelésre.
+A **Duelers** projekt letölthető csomagjai telepíthetők és működőképesek.
+A forráskód és a fordításhoz szükséges információk elérhetők.
+Csak a desktop verzió kerül tesztelésre.
 
 ---
 
@@ -98,7 +100,6 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 - A tesztterv
 - Performancia teszteléshez tartozó szcenáriók  (min. 5 darab)
-- Kérdőívek és válaszaik (min. 20 darab)
 - Lefedettségi elemzés szkópjaként választott feature set (legalább 50%-os lefedettség)
 - Kiemelt, elemzett teljesítményproblémákról szóló riport
 
@@ -108,37 +109,24 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ### Lefedettségi tesztelés belépési feltételei:
 
-- A tesztterv jóváhagyása  
-- A szükséges fejlesztői eszközök telepítése  
-- Valamely text editor rendelkezésre állása  
+- A tesztterv jóváhagyása
+- Főbb tesztelendő területek meghatározása
+- JUnit beüzemelése
 
 ### Lefedettségi tesztelés kilépési feltételei:
 
 - Elérendő legalább 50% lefedettség összeségében (legalább 15 teszt)
 
-Főbb tesztek (30-40%):
-- Játékmenet alaplogikája (körök kezelése, harcrendszer)
-- Hős képességek és tárgyak (működésük, hatásaik)
-- Győzelmi feltételek (nyerés és vesztés egyaránt)
-- AI viselkedés (ha van, döntéshozatal teszt)
-- Kritikus hibák (korábbi hibajelentések alapján, ha van)
-
-További tesztek (10-20%):
-- Felhasználói felület (UI, használhatósági szempontból fontos lehet)
-- Adatbázis-kezelés (ha elég kevés adat tárolása)
-- Hálózati funkciók (ha online fut)
-
 ### Performancia tesztelés belépési feltételei:
 
 - A tesztterv jóváhagyása  
 - A játék sikeres futtatása  
-- Szcenáriók és kérdőívek elkészülése  
-- Önkétesei csoportok felállása  
+- Szcenáriók elkészülése  
+- JMeter konfigurálása
 
 ### Performancia tesztelés kilépési feltételei:
 
-- Minimum 5 szcenárió és kérdőív kitöltése  
-- Minimum 20 felhasználó kitöltötte a kérdőíveket  
+- Minimum 5 szcenárió teljesítése JMeter-rel  
 - Az eredmények feldolgozása  
 
 ---
@@ -150,14 +138,12 @@ További tesztek (10-20%):
 - Átlagos desktop (Windows/MacOS/Linux)  
 - Java környezet  
 - JMeter
-- Google Forms
 
 ### Lefedettségi teszteléshez szükséges eszközök:
 
 - Átlagos desktop (Windows/MacOS/Linux)  
 - Java környezet  
-- Java környezet
-- JUnit
+- JUnit 5
 
 ---
 
@@ -174,7 +160,7 @@ További tesztek (10-20%):
 #### 2. Mérföldkő
 - **2.1** Tesztelési toolok felkutatása és beüzemelése  
 - **2.2** Teszt szcenáriók megalkotása  
-- **2.3** Teszt kérdések megírása  
+- **2.3** Főbb tesztelendő területek meghatározása 
 - **2.4** Lefedettségi tesztfutások logjainak kiértékelése  
 - **2.5** Performancia tesztfutások eredményeinek feldolgozása  
 - **2.6** Köztes riport elkészítése  
@@ -192,6 +178,6 @@ További tesztek (10-20%):
 | **Név**         | **Felelősség**                                                                                               |
 |-----------------|------------------------------------------------------------------------------------------------------------|
 | **Szabó Tímea**  | Tesztvezető: A tesztelési folyamat irányítása, a tesztcsapat koordinálása és a tesztterv betartásának biztosítása. Felelős a teszteredmények összegyűjtéséért és bemutatásáért. |
-| **Kardos Tamás** | Integrációs Tesztelő: Az integrációs tesztek végrehajtása a különböző rendszerkomponensek közötti együttműködés ellenőrzésére. Feladata a tesztkörnyezet előkészítése, tesztelési forgatókönyvek kidolgozása, a tesztelési eredmények dokumentálása, valamint részletes jelentés készítése az észlelt problémákról és javaslatokról. |
+| **Kardos Tamás** | Performancia Tesztelő: A rendszer teljesítményének tesztelésére összpontosít. Feladata a performancia tesztek tervezése és végrehajtása, az eredmények elemzése és jelentések készítése a teljesítményproblémák feltárásáról. |
 | **Török Tamás**  | Lefedettségi Tesztelő: A forráskód lefedettségének tesztelése. Feladata lefedettségi tesztelési eszközök használata, a lefedettségi szint dokumentálása, és az eredmények elemzése. |
-| **Kovács Norbert**| Performancia Tesztelő: A rendszer teljesítményének tesztelésére összpontosít. Feladata a performancia tesztek tervezése és végrehajtása, az eredmények elemzése és jelentések készítése a teljesítményproblémák feltárásáról. |
+| **Kovács Norbert**| Tesztelési támogató: Feladata, hogy a tesztelési folyamat során felmerülő egyéb feladatokat ellássa, amelyek nem kifejezetten másokhoz tartoznak. |
