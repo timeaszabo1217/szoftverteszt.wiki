@@ -110,7 +110,7 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 ### Lefedettségi tesztelés belépési feltételei:
 
 - A tesztterv jóváhagyása
-- Főbb tesztelendő területek meghatározása
+- [[Főbb tesztelendő területek|Főbb-tesztelendő-területek]]
 - JUnit beüzemelése
 
 ### Lefedettségi tesztelés kilépési feltételei:
