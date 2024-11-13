@@ -30,7 +30,7 @@ A **Duelers** egy körökre osztott stratégiai játék, amely Java és LibGDX t
 
 A játékban két játékos küzd egymás ellen, különböző hősökkel, varázslatokkal, tárgyakkal, valamint különleges képességekkel próbálják legyőzni egymást.  
 A projekt célja a **Duelers** játékmenetének és technikai működésének tesztelése, különös tekintettel a stabilitásra és a játékélményre.  
-A tesztelési folyamat során lefedettségi tesztelést és funkcionális tesztelést alkalmazunk, valamint performancia teszteléseket végzünk.  
+A tesztelési folyamat során lefedettségi tesztelést alkalmazunk, valamint performancia teszteléseket végzünk.  
 A tesztelés célja a játék minőségének javítása, a hibák feltárása, valamint a felhasználói élmény fejlesztése.
 
 ---
@@ -81,7 +81,7 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ### Tesztszintek
 
-- **Lefedettségi tesztelés:** modulszinten
+- **Lefedettségi tesztelés:** modulszinten, elsősorban a Client oldalról
 - **Performancia tesztelés:** rendszerteszt szinten
 
 ### Teszt típusok
