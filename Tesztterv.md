@@ -100,7 +100,7 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 - A tesztterv
 - Performancia teszteléshez tartozó szcenáriók  (min. 5 darab)
-- Lefedettségi elemzés szkópjaként választott feature set (25%-os lefedettség a [[Köztes riportig|koztes-riport]], 50% az egész projekt során)
+- Lefedettségi elemzés szkópjaként választott feature set (25%-os lefedettség a köztes riportig, 50% az egész projekt során, a végső riportig)
 - Kiemelt, elemzett teljesítményproblémákról szóló riport
 
 ---
