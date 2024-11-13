@@ -3,13 +3,14 @@ title: Köztes riport
 ---
 
 
+
 # Köztes riport
 
 **Azonosító:** KR-001-DUEL  
 **Cím:** Köztes riport – Duelers projekt előrehaladási összefoglaló  
 **Dátum:** 2024.11.13.  
 **Készítette:** Szabó Tímea, Kardos Tamás, Török Tamás, Kovács Norbert  
-**Videó:** [https://youtu.be/WFp4oRdav2w](How to run Duelers test in IntellIJ IDEA)
+**Videó:** [https://youtu.be/WFp4oRdav2w](https://youtu.be/WFp4oRdav2w)
 
 ---
 
