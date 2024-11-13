@@ -1,4 +1,4 @@
-# Köztes (előrehaladási) riport
+# Köztes riport
 
 **Azonosító:** KR-001-DUEL  
 **Cím:** Köztes riport – Duelers projekt előrehaladási összefoglaló  
