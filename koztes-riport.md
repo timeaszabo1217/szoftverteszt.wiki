@@ -1,3 +1,6 @@
+---
+title: Köztes riport
+---
 # Köztes riport
 
 **Azonosító:** KR-001-DUEL  
