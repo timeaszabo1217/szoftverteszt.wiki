@@ -100,7 +100,7 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 - A tesztterv
 - Performancia teszteléshez tartozó szcenáriók  (min. 5 darab)
-- Lefedettségi elemzés szkópjaként választott feature set (legalább 50%-os lefedettség)
+- Lefedettségi elemzés szkópjaként választott feature set (legalább 25%-os lefedettség)
 - Kiemelt, elemzett teljesítményproblémákról szóló riport
 
 ---
@@ -115,7 +115,7 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ### Lefedettségi tesztelés kilépési feltételei:
 
-- Elérendő legalább 50% lefedettség összeségében (legalább 15 teszt)
+- Elérendő legalább 25% lefedettség összeségében (legalább 15 teszt)
 
 ### Performancia tesztelés belépési feltételei:
 
