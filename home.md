@@ -5,6 +5,7 @@ title: Tesztterv
 
 
 
+
 # Tesztterv
 
 ## Dokumentumra vonatkozó adatok
@@ -116,7 +117,7 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 ### Lefedettségi tesztelés belépési feltételei:
 
 - A tesztterv jóváhagyása
-- [[Főbb tesztelendő területek meghatározása|Főbb-tesztelendő-területek]]
+- [[Főbb tesztelendő területek|Főbb-tesztelendő-területek]] meghatározása
 - JUnit beüzemelése
 
 ### Lefedettségi tesztelés kilépési feltételei:
@@ -167,7 +168,7 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 #### 2. Mérföldkő
 - **2.1** Tesztelési toolok felkutatása és beüzemelése  
 - **2.2** [[Teszt szcenáriók|Teszt-szcenáriók]] megalkotása  
-- **2.3** Főbb tesztelendő területek meghatározása 
+- **2.3** [[Főbb tesztelendő területek|Főbb-tesztelendő-területek]] meghatározása
 - **2.4** Lefedettségi tesztfutások logjainak kiértékelése  
 - **2.5** Performancia tesztfutások eredményeinek feldolgozása  
 - **2.6** [[Köztes riport|koztes-riport]] elkészítése  
