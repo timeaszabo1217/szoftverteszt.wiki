@@ -3,6 +3,7 @@ title: Tesztterv
 ---
 
 
+
 # Tesztterv
 
 ## Dokumentumra vonatkozó adatok
@@ -51,7 +52,6 @@ Csak a desktop verzió kerül tesztelésre.
 ## Érdekelt felek
 
 - **Tesztelő csapat:** a teszt tervezését és lebonyolítását végzik  
-- **Tesztelésbe bevont önkéntesek:** a játékélmény tesztelésében vesznek részt, véleményük kérdőívek segítségével kerül kiértékelésre  
 - **Gyakorlatvezető:** meghatározza a követelményeket és értékeli a teljesítéseket  
 - **Fejlesztő:** lehetőséget kap a játékélmény fejlesztését szolgáló ötletek kidolgozására
 
