@@ -4,6 +4,7 @@ title: Tesztterv
 
 
 
+
 # Tesztterv
 
 ## Dokumentumra vonatkozó adatok
@@ -120,8 +121,8 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ### Lefedettségi tesztelés kilépési feltételei:
 
-- Köztes fázis: 25% lefedettség a Client oldal tesztelésében (legalább 15 teszt)
-- Teljes projekt: 50% lefedettségi cél a teljes rendszerben
+- Köztes fázis: 25% lefedettség a Client oldal tesztelésében
+- Teljes projekt: 50% lefedettségi cél a teljes rendszerben (legalább 15 teszt)
 
 ### Performancia tesztelés belépési feltételei:
 
