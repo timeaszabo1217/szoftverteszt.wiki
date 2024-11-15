@@ -6,6 +6,7 @@ title: Tesztterv
 
 
 
+
 # Tesztterv
 
 ## Dokumentumra vonatkozó adatok
@@ -117,7 +118,7 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 ### Lefedettségi tesztelés belépési feltételei:
 
 - A tesztterv jóváhagyása
-- [[Főbb tesztelendő területek|Főbb-tesztelendő-területek]] meghatározása
+- Főbb tesztelendő területek meghatározása
 - JUnit beüzemelése
 
 ### Lefedettségi tesztelés kilépési feltételei:
