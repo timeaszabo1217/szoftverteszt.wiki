@@ -2,6 +2,7 @@
 title: Tesztterv
 ---
 
+
 # Tesztterv
 
 ## Dokumentumra vonatkozó adatok
@@ -103,7 +104,7 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 ## Teszttermékek
 
 - A tesztterv
-- Performancia teszteléshez tartozó szcenáriók  (min. 5 darab)
+- Performancia teszteléshez tartozó szcenáriók  (min. 3 darab)
 - Lefedettségi elemzés szkópjaként választott feature set (25%-os lefedettség a köztes riportig, 50% az egész projekt során, a végső riportig)
 - Kiemelt, elemzett teljesítményproblémákról szóló riport
 
@@ -131,7 +132,7 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ### Performancia tesztelés kilépési feltételei:
 
-- Minimum 5 szcenárió teljesítése JMeter-rel  
+- Minimum 3 szcenárió teljesítése JMeter-rel  
 - Az eredmények feldolgozása  
 
 ---
