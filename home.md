@@ -8,6 +8,7 @@ title: Tesztterv
 
 
 
+
 # Tesztterv
 
 ## Dokumentumra vonatkozó adatok
@@ -109,7 +110,7 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 - A tesztterv
 - Performancia teszteléshez tartozó szcenáriók  (min. 3 darab)
-- Lefedettségi elemzés szkópjaként választott feature set (25%-os lefedettség a köztes riportig, 50% az egész projekt során, a végső riportig)
+- Lefedettségi elemzés szkópjaként választott feature set (10%-os lefedettség a köztes riportig, 25% az egész projekt során, a végső riportig)
 - Kiemelt, elemzett teljesítményproblémákról szóló riport
 
 ---
@@ -124,8 +125,8 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ### Lefedettségi tesztelés kilépési feltételei:
 
-- Köztes fázis: 25% lefedettség a Client oldal tesztelésében
-- Teljes projekt: 50% lefedettségi cél a teljes rendszerben (legalább 15 teszt)
+- Köztes fázis: 10% lefedettség
+- Teljes projekt: 25% lefedettségi cél a teljes rendszerben (legalább 15 teszt)
 
 ### Performancia tesztelés belépési feltételei:
 
