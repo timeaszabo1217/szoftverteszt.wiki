@@ -9,6 +9,7 @@ title: Tesztterv
 
 
 
+
 # Tesztterv
 
 ## Dokumentumra vonatkozó adatok
@@ -20,7 +21,6 @@ title: Tesztterv
 - Szabó Tímea, tesztelő
 - Kardos Tamás, tesztelő
 - Török Tamás, tesztelő
-- Kovács Norbert, tesztelő
 
 ---
 
@@ -31,6 +31,7 @@ title: Tesztterv
 | 1.0    | 2024.10.10.    | A dokumentum kezdeti kiadása |
 | 1.1    | 2024.10.12.    | A dokumentum javított kiadása |
 | 1.2    | 2024.11.10.    | A dokumentum javított kiadása |
+| 1.3    | 2024.11.30.    | A dokumentum javított kiadása |
 
 ---
 
@@ -191,4 +192,3 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 | **Szabó Tímea**  | Tesztvezető: A tesztelési folyamat irányítása, a tesztcsapat koordinálása és a tesztterv betartásának biztosítása. Felelős a teszteredmények összegyűjtéséért és bemutatásáért. |
 | **Kardos Tamás** | Performancia Tesztelő: A rendszer teljesítményének tesztelésére összpontosít. Feladata a performancia tesztek tervezése és végrehajtása, az eredmények elemzése és jelentések készítése a teljesítményproblémák feltárásáról. |
 | **Török Tamás**  | Lefedettségi Tesztelő: A forráskód lefedettségének tesztelése. Feladata lefedettségi tesztelési eszközök használata, a lefedettségi szint dokumentálása, és az eredmények elemzése. |
-| **Kovács Norbert**| Tesztelési támogató: Feladata, hogy a tesztelési folyamat során felmerülő egyéb feladatokat ellássa, amelyek nem kifejezetten másokhoz tartoznak. |
