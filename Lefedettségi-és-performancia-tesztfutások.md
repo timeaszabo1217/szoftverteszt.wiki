@@ -12,7 +12,7 @@ A tesztelés célja a **Duelers** játék funkcionalitásának és teljesítmén
 - **Fókuszált tesztelési terület:** Client oldal
 - **Kitűzött cél a Client oldalra:** 40%
 - **Elért eredmény a Client oldalon:** 41%
-- A tesztelt funkciók közé tartozott:
+- **A tesztelt funkciók közé tartozott:**
   - Game.java (x metódusból lefutott y darab)
   - GameCenter.java stb...
 
