@@ -12,7 +12,7 @@ A tesztelés célja a **Duelers** játék funkcionalitásának és teljesítmén
 - **Fókuszált tesztelési terület:** Client oldal
 - **Kitűzött cél a Client oldalra:** 40% modulszinten
 - **Elért eredmény a Client oldalon:** 41% osztályokra (modulszint), 36% metódusokra, 21% kódsorokra, 17% ágakra
-- **Összesen:** 287 teszt készült, melyből 269 sikeresen lefutott (✔) és 18 bukott (✘)
+- **Összesen:** 287 teszt készült, melyből 269 sikeresen lefutott (✔) és 18 bukott (✖)
 - **A tesztelt funkciók közé tartozott:**
   - GameTest.java (100%)
   - GameCenterTest.java (100%)
