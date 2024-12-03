@@ -1,1 +1,1 @@
-[[{kiértékelések}|Végső-riport/{kiértékelések}]]
+[[Kiértékelések|Végső-riport/{kiértékelések}]]
