@@ -15,6 +15,7 @@ title: Tesztterv
 
 
 
+
 # Tesztterv
 
 ## Dokumentumra vonatkozó adatok
@@ -176,7 +177,7 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 - **1.1** GitLab felállítása  
 - **1.2** Tesztterv 1.0 verziójának elkészítése  
 - **1.3** Tesztterv 1.1 verziójának elkészítése (javított verzió)  
-- **1.4** Fő tesztterv véglegesítése  
+- **1.4** [[Fő tesztterv|Home]] véglegesítése  
 
 #### 2. Mérföldkő
 - **2.1** Tesztelési toolok felkutatása és beüzemelése  
@@ -184,13 +185,13 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 - **2.3** [[Főbb tesztelendő területek|Főbb-tesztelendő-területek]] meghatározása  
 - **2.4** [Lefedettségi tesztfutások](https://youtu.be/WFp4oRdav2w) logjainak kiértékelése  
 - **2.5** [Performancia tesztfutások](https://youtu.be/WFp4oRdav2w) eredményeinek feldolgozása  
-- **2.6** [[Köztes riport|koztes-riport]] elkészítése  
+- **2.6** [[Köztes riport|Köztes-riport]] elkészítése  
 
 #### 3. Mérföldkő
 - **3.1** Lefedettségi tesztfutások újbóli elemzése  
 - **3.2** Performancia tesztfutások újbóli elemzése  
 - **3.3** Lefedettségi és performancia tesztfutások eredményeinek végleges kiértékelése  
-- **3.4** Végső riport elkészítése  
+- **3.4** [[Végső riport|Végső-riport]] elkészítése  
 
 ![DuelystGG_Gantt_diagram](uploads/6845a2cbca6228589dbf879735436e2c/DuelystGG_Gantt_diagram.png)
 
