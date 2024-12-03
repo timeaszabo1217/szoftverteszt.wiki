@@ -18,7 +18,7 @@ title: Köztes riport
 
 ## 1. Vezetői összefoglaló
 
-A Duelers projekt köztes szakaszában a kitűzött célok teljesítése folyamatban van. A projekt legfontosabb mérföldköveinek elérését időarányosan sikerült biztosítani. A lefedettségi tesztek és a performancia tesztek előrehaladása a tervezett ütem szerint történik. Eddig a lefedettségi teszteknél a célkitűzött 10%-os lefedettségi arányt sikerült elérni. A további fejlesztések és tesztek révén biztosított az 25%-os lefedettség elérése a projekt végére. Eddig nem merült fel jelentős eltérés a tervtől.
+A Duelers projekt köztes szakaszában a kitűzött célok teljesítése folyamatban van. A projekt legfontosabb mérföldköveinek elérését időarányosan sikerült biztosítani. A lefedettségi tesztek és a performancia tesztek előrehaladása a tervezett ütem szerint történik. Eddig a lefedettségi teszteknél a célkitűzött 10%-os lefedettségi arányt sikerült elérni. A további fejlesztések és tesztek révén biztosított az 20%-os lefedettség elérése a projekt végére. Eddig nem merült fel jelentős eltérés a tervtől.
 
 ---
 
@@ -30,7 +30,7 @@ A Duelers projekt köztes szakaszában a kitűzött célok teljesítése folyama
 2. **Tesztterv készítése és véglegesítése**
    - A tesztterv kidolgozása és javítása a követelmények alapján.
 3. **Lefedettségi tesztelés előkészítése és futtatása**
-   - JUnit beüzemelése és elsődleges lefedettségi tesztek elvégzése a Client oldal kódjának 28%-os lefedettségéig.
+   - JUnit beüzemelése és elsődleges lefedettségi tesztek elvégzése a Client oldal kódjának 20%-os lefedettségéig.
 4. **Performancia tesztelési alapok lefektetése**
    - JMeter környezet beállítása és szcenáriók kidolgozása.
 
@@ -58,7 +58,7 @@ A Duelers projekt köztes szakaszában a kitűzött célok teljesítése folyama
 
 ## 5. Előrehaladás a terv alapján
 
-Az ütemezés alapján a projekt megfelelően halad a tervezett célok eléréséhez. A köztes riportig kitűzött feladatok mindegyike teljesítésre került, beleértve a GitLab issue-k dokumentációját, a tesztterv elkészítését, valamint az előírt 10%-os lefedettségi arány elérését. 
+Az ütemezés alapján a projekt megfelelően halad a tervezett célok eléréséhez. A köztes riportig kitűzött feladatok mindegyike teljesítésre került, beleértve a GitLab issue-k dokumentációját, a tesztterv elkészítését, valamint az előírt 10%-os lefedettségi arány elérését a Client oldalra vonatkozóan. 
 
 ---
 
