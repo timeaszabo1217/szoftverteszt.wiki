@@ -29,9 +29,9 @@ A tesztelés célja a **Duelers** játék funkcionalitásának és teljesítmén
 
 ## 4. Problémák és Kihívások
 - A lefedettségi tesztelés nem tudta teljes mértékben lefedni a komplex funkciókat.
-- A performancia tesztelés során a nagyobb terhelés problémákat okozott.
+- A performancia tesztelés során nem tudtunk ...
 
 ---
 
 ## 5. Következtetés
-A tesztelés során sikerült elérni a kitűzött célok jelentős részét. A tesztelés segítette a hibák és teljesítménybeli problémák azonosítását, és hozzájárult a projekt minőségének javításához. A tesztelési eredmények alapján a Duelers játék stabil, de szükséges további fejlesztések végrehajtása, mivel a kód elavult, és már öt éve nem történt frissítés. Ennek következtében számos verziókülönbség és inkompatibilitás lépett fel, különösen a használt könyvtárak és eszközök tekintetében.
+A tesztelés során sikerült elérni a kitűzött célok jelentős részét. A tesztelési eredmények alapján a Duelers játék stabil, de szükséges további fejlesztések végrehajtása, mivel a kód elavult, és már öt éve nem történt frissítés. Ennek következtében számos verziókülönbség és inkompatibilitás lépett fel, különösen a használt könyvtárak és eszközök tekintetében.
