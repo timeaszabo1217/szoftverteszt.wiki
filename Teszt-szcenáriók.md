@@ -16,3 +16,4 @@
 - **Cél**: A szerver válaszidejének mérése különböző terhelési szinteken (pl. 500, 1000 és 1500 kliens/sec)
 - **Feltétel**: A szerver stabilan működik, és képes különböző terheléseket fogadni
 - **Kritérium**: A válaszidő átlaga minden terhelési szintnél belül maradjon a megadott határon (pl. 20 ms átlag), szórás mértéke a terhelési szint növekedésével arányos maradjon
+
