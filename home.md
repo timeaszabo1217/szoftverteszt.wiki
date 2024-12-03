@@ -14,6 +14,7 @@ title: Tesztterv
 
 
 
+
 # Tesztterv
 
 ## Dokumentumra vonatkozó adatok
@@ -96,7 +97,7 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ### Tesztszintek
 
-- **Lefedettségi tesztelés:** modulszinten (Client oldalról)
+- **Lefedettségi tesztelés:** modulszinten (a Client oldal kódját előtérbe helyezve)
 - **Performancia tesztelés:** rendszerteszt szinten
 
 ### Teszt típusok
@@ -115,7 +116,9 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 - A tesztterv
 - Performancia teszteléshez tartozó szcenáriók  (min. 3 darab)
-- Lefedettségi elemzés szkópjaként választott feature set (10%-os lefedettség a köztes riportig, 20% a Client oldalról végső riportig)
+- Lefedettségi elemzés szkópjaként választott feature set:  
+  - Köztes riport: teljes rendszer szinten 10%-os lefedettség, amelyhez a Client oldalról 20%-os lefedettség tartozik.  
+  - Végső riport: teljes rendszer szinten 20%-os lefedettség, amelyhez a Client oldalról 40%-os lefedettség tartozik.  
 - Kiemelt, elemzett teljesítményproblémákról szóló riport
 
 ---
@@ -130,8 +133,10 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 
 ### Lefedettségi tesztelés kilépési feltételei:
 
-- Köztes fázis: 10% lefedettség
-- Teljes projekt: 20% lefedettségi cél a Client oldalról (legalább 15 teszt)
+- Köztes fázis:  
+  - A teljes rendszer szintjén 10% kódlefedettség elérése, amelyhez a Client oldal 20%-os lefedettsége szükséges.  
+- Végső fázis:  
+  - A teljes rendszer szintjén 20% kódlefedettség elérése, amelyhez a Client oldal kódjára vonatkozóan 40%-os lefedettség a cél.  
 
 ### Performancia tesztelés belépési feltételei:
 
