@@ -1,1 +1,0 @@
-*Lefedettségi és performancia tesztfutások eredményeinek végleges kiértékelése*
