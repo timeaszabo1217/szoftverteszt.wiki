@@ -12,6 +12,7 @@ title: Tesztterv
 
 
 
+
 # Tesztterv
 
 ## Dokumentumra vonatkozó adatok
@@ -185,7 +186,7 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 - **3.3** Lefedettségi és performancia tesztfutások eredményeinek végleges kiértékelése  
 - **3.4** Végső riport elkészítése  
 
-![DuelystGG_Gantt_diagram](uploads/faef8cc32288cca8f933b24fc28d99c1/DuelystGG_Gantt_diagram.png)
+![DuelystGG_Gantt_diagram](uploads/6845a2cbca6228589dbf879735436e2c/DuelystGG_Gantt_diagram.png)
 
 ## Felelősségek kiosztása
 
