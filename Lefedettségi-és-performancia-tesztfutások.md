@@ -10,11 +10,13 @@ A tesztelés célja a **Duelers** játék funkcionalitásának és teljesítmén
 ## 2. Lefedettségi Tesztelés Eredményei
 - **Teljes rendszer kódlefedettség célja:** 20%
 - **Fókuszált tesztelési terület:** Client oldal
-- **Kitűzött cél a Client oldalra:** 40%
-- **Elért eredmény a Client oldalon:** 41%
+- **Kitűzött cél a Client oldalra:** 40% modulszinten
+- **Elért eredmény a Client oldalon:** 41% osztályokra (modulszint), 36% metódusokra, 21% kódsorokra, 17% ágakra
+- **Összesen:** 287 teszt készült, melyből 269 sikeresen lefutott (✔) és 18 bukott (✘)
 - **A tesztelt funkciók közé tartozott:**
-  - Game.java (x metódusból lefutott y darab)
-  - GameCenter.java stb...
+  - GameTest.java (100%)
+  - GameCenterTest.java (100%)
+  - ...
 
 ![client_41Percent](uploads/17ad34ee1bf827cec99bbbc62976e8d8/client_41Percent.png)
 
