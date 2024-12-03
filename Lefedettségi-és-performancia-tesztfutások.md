@@ -3,27 +3,24 @@
 ---
 
 ## 1. Bevezetés
----
 A tesztelés célja a **Duelers** játék funkcionalitásának és teljesítményének tesztelése. Az alábbiakban bemutatjuk a tesztelés eredményeit, az elért lefedettséget és a teljesítménybeli eredményeket.
 
 ---
 
 ## 2. Lefedettségi Tesztelés Eredményei
----
 - **Teljes rendszer kódlefedettség célja:** 20%
 - **Fókuszált tesztelési terület:** Client oldal
 - **Kitűzött cél a Client oldalra:** 40%
 - **Elért eredmény a Client oldalon:** 41%
 - A tesztelt funkciók közé tartozott:
- - Game.java (x metódusból lefutott y darab)
- - GameCenter.java stb...
+  - Game.java (x metódusból lefutott y darab)
+  - GameCenter.java stb...
 
 ![client_41Percent](uploads/17ad34ee1bf827cec99bbbc62976e8d8/client_41Percent.png)
 
 ---
 
 ## Performancia Tesztelés Eredményei  
----  
 - **Kliensek Kezelése:** A szerver stabil maradt több kliens egyidejű fel- és lecsatlakoztatása mellett, a válaszidők 30 ms alatt maradtak.  
 - **Stabilitás Hosszabb Távú Terhelés Mellett:** A szerver stabilan működött 1 órás terhelés alatt, a válaszidő nem emelkedett, és nem futott ki erőforrásokból.  
 - **Különböző Terhelés Mellett Válaszidők Mérése:** A válaszidő átlagosan 20 ms alatt maradt a különböző terhelési szinteken (500, 1000, 1500 kliens/sec), és a szórás arányos maradt a terhelés növekedésével.
@@ -31,12 +28,10 @@ A tesztelés célja a **Duelers** játék funkcionalitásának és teljesítmén
 ---
 
 ## 4. Problémák és Kihívások
----
 - A lefedettségi tesztelés nem tudta teljes mértékben lefedni a komplex funkciókat.
 - A performancia tesztelés során a nagyobb terhelés problémákat okozott.
 
 ---
 
 ## 5. Következtetés
----
 A tesztelés során sikerült elérni a kitűzött célok jelentős részét. A tesztelés segítette a hibák és teljesítménybeli problémák azonosítását, és hozzájárult a projekt minőségének javításához. A tesztelési eredmények alapján a Duelers játék stabil, de szükséges további fejlesztések végrehajtása, mivel a kód elavult, és már öt éve nem történt frissítés. Ennek következtében számos verziókülönbség és inkompatibilitás lépett fel, különösen a használt könyvtárak és eszközök tekintetében.
