@@ -16,6 +16,7 @@ title: Tesztterv
 
 
 
+
 # Tesztterv
 
 ## Dokumentumra vonatkozó adatok
@@ -190,7 +191,7 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 #### 3. Mérföldkő
 - **3.1** Lefedettségi tesztfutások újbóli elemzése  
 - **3.2** Performancia tesztfutások újbóli elemzése  
-- **3.3** Lefedettségi és performancia tesztfutások eredményeinek végleges kiértékelése  
+- **3.3** [Lefedettségi és performancia tesztfutások](Lefedettségi-és-performancia-tesztfutások) eredményeinek végleges kiértékelése  
 - **3.4** [[Végső riport|Végső-riport]] elkészítése  
 
 ![DuelystGG_Gantt_diagram](uploads/6845a2cbca6228589dbf879735436e2c/DuelystGG_Gantt_diagram.png)
