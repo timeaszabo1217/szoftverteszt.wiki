@@ -22,6 +22,9 @@ A tesztelés célja a **Duelers** játék funkcionalitásának és teljesítmén
 - **Stabilitás Hosszabb Távú Terhelés Mellett:** A szerver stabilan működött 1 órás terhelés alatt, a válaszidő nem emelkedett, és nem futott ki erőforrásokból.  
 - **Különböző Terhelés Mellett Válaszidők Mérése:** A válaszidő átlagosan 20 ms alatt maradt a különböző terhelési szinteken (500, 1000, 1500 kliens/sec), és a szórás arányos maradt a terhelés növekedésével.
 
+![aggregate_graph](uploads/da2f52d565066c7d1b43e08060a1eb36/aggregate_graph.png)
+![graph_results](uploads/484123598e3e7f298bb0ca457f4ac0d6/graph_results.png)
+
 ---
 
 ## 4. Problémák és Kihívások
