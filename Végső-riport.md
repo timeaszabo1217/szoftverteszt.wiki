@@ -9,7 +9,7 @@
 
 ## 1. Vezetői összefoglaló
 
-A Duelers projektet sikeresen befejeztük, és örömmel jelenthetjük, hogy minden célunkat elértük. A kódlefedettség elérte a tervezett 20%-ot, a performancia tesztek pedig úgy sikerültek, ahogy reméltük. Az egész folyamat jól haladt, komolyabb problémák vagy eltérések nélkül, ami nagyban köszönhető a csapat alapos munkájának. A [Tesztterv](Home) és a [GitLab issue](https://git-okt.sed.inf.szte.hu/teszteles_alapjai_2024/ibk004g7/bravo/-/issues/?sort=created_date&state=all&first_page_size=20)-k végig segített abban, hogy minden átlátható és gördülékeny legyen. Összességében egy nagyon eredményes és jól szervezett projektet zártunk.
+A Duelers projektet sikeresen befejeztük, és örömmel jelenthetjük, hogy minden célunkat elértük. A kódlefedettség elérte a tervezett 20%-ot, a performancia tesztek pedig úgy sikerültek, ahogy reméltük. Az egész folyamat jól haladt, komolyabb problémák vagy eltérések nélkül, ami nagyban köszönhető a csapat alapos munkájának. A [Tesztterv](Home) és a [GitLab issue](https://git-okt.sed.inf.szte.hu/teszteles_alapjai_2024/ibk004g7/bravo/-/issues/?sort=created_date&state=all&first_page_size=20)-k végig segítettek abban, hogy minden átlátható és gördülékeny legyen. Különösen fontos volt a csapat kommunikációja, amelyeket issue-ként dokumentáltunk. Összességében egy nagyon eredményes és jól szervezett projektet zártunk.
 
 ---
 
