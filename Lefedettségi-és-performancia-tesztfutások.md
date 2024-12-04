@@ -29,7 +29,7 @@ A tesztelés célja a **Duelers** játék funkcionalitásának és teljesítmén
 
 ## 4. Problémák és Kihívások
 - A lefedettségi tesztelés nem tudta teljes mértékben lefedni a komplex funkciókat.
-- A performancia tesztelés során nem tudtunk ...
+- A performancia tesztelés során nem tudtuk megfelelően kialakítani és szimulálni a szerver és a kliens közti kapcsolatot, így az apróbb funkciók tesztelését nem tudtuk kivitelezni.
 
 ---
 
