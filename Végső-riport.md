@@ -25,7 +25,7 @@ A Duelers projektet sikeresen befejeztük, és örömmel jelenthetjük, hogy min
 3. **Tesztterv teljesítése**
    - A teszttervben megfogalmazott valamennyi célkitűzés végrehajtása
 4. **Dokumentáció zárása**
-   - Az összes GitLab issue lezárása, a tényleges ráfordítások és megjegyzések feltüntetésével
+   - Az összes [GitLab issue](https://git-okt.sed.inf.szte.hu/teszteles_alapjai_2024/ibk004g7/bravo/-/issues/?sort=created_date&state=all&first_page_size=20) lezárása, a tényleges ráfordítások és megjegyzések feltüntetésével
    - Záró dokumentációk elkészítése
 
 ---
@@ -34,7 +34,7 @@ A Duelers projektet sikeresen befejeztük, és örömmel jelenthetjük, hogy min
 
 - **Lefedettségi tesztek** – A Client oldal 41%-os kódlefedettsége biztosított, túlteljesítve a teljes kódra kikötött 20%-os célkitűzést.
 - **Performancia tesztek** – Az alkalmazás stabilitását és skálázhatóságát igazoló eredmények. 
-- **Dokumentáció** – Minden feladat és eredmény GitLab-ban rögzítve, beleértve a becsült és tényleges ráfordításokat is.
+- **Dokumentáció** – Minden feladat és eredmény GitLab-bon rögzítve, beleértve a becsült és tényleges ráfordításokat is.
 - **Tesztterv teljesítése** – A projekt összes szakaszában biztosított a teszttervben megfogalmazott követelmények teljesítése.
 
 ---
