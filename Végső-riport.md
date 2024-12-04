@@ -4,7 +4,6 @@
 **Cím:** Végső riport – Duelers projekt záró összefoglaló  
 **Dátum:** 2024.12.04.  
 **Készítette:** Szabó Tímea, Kardos Tamás, Török Tamás
-[**Lefedettségi és performancia tesztfutások eredményeinek végleges kiértékelése:**](Lefedettségi-és-performancia-tesztfutások)
 
 ---
 
