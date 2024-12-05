@@ -1,5 +1,6 @@
-# Lefedettségi és Performancia Tesztfutások Eredményeinek Végleges Kiértékelése
-
+---
+title: Lefedettségi és Performancia Tesztfutások Eredményeinek Végleges Kiértékelése
+---
 ## 1. Bevezetés
 A tesztelés célja a **Duelers** játék funkcionalitásának és teljesítményének tesztelése. Az alábbiakban bemutatjuk a tesztelés eredményeit, az elért lefedettséget és a teljesítménybeli eredményeket.
 
