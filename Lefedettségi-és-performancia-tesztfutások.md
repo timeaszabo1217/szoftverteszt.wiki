@@ -1,6 +1,7 @@
 ---
 title: Lefedettségi és Performancia Tesztfutások Eredményeinek Végleges Kiértékelése
 ---
+
 ## 1. Bevezetés
 A tesztelés célja a **Duelers** játék funkcionalitásának és teljesítményének tesztelése. Az alábbiakban bemutatjuk a tesztelés eredményeit, az elért lefedettséget és a teljesítménybeli eredményeket.
 
@@ -18,7 +19,7 @@ A tesztelés célja a **Duelers** játék funkcionalitásának és teljesítmén
 
 ---
 
-## Performancia Tesztelés Eredményei  
+## 3. Performancia Tesztelés Eredményei  
 - **Kliensek Kezelése:** A szerver stabil maradt több kliens egyidejű fel- és lecsatlakoztatása mellett, a válaszidők 30 ms alatt maradtak.  
 - **Stabilitás Hosszabb Távú Terhelés Mellett:** A szerver stabilan működött 1 órás terhelés alatt, a válaszidő nem emelkedett, és nem futott ki erőforrásokból.  
 - **Különböző Terhelés Mellett Válaszidők Mérése:** A válaszidő átlagosan 20 ms alatt maradt a különböző terhelési szinteken (500, 1000, 1500 kliens/sec), és a szórás arányos maradt a terhelés növekedésével.
