@@ -34,7 +34,7 @@ A Duelers projektet sikeresen befejeztük, és örömmel jelenthetjük, hogy min
 
 - **Lefedettségi tesztek** – A Client oldal 41%-os kódlefedettsége biztosított, túlteljesítve a teljes kódra kikötött 20%-os célkitűzést.
 - **Performancia tesztek** – Az alkalmazás stabilitását és skálázhatóságát igazoló eredmények. 
-- **Dokumentáció** – Minden feladat és eredmény GitLab-bon rögzítve, beleértve a becsült és tényleges ráfordításokat is.
+- **Dokumentáció** – Minden feladat és eredmény GitLab-on rögzítve, beleértve a becsült és tényleges ráfordításokat is.
 - **Tesztterv teljesítése** – A projekt összes szakaszában biztosított a teszttervben megfogalmazott követelmények teljesítése.
 
 ---
@@ -56,7 +56,7 @@ A Duelers projektet sikeresen befejeztük, és örömmel jelenthetjük, hogy min
 A projekt a tervezett ütemben és minőségben valósult meg, és az alábbi formális követelményeknek felelt meg:
 
 - **Tesztterv tartalma**: A teszttervben meghatározott célkitűzések maradéktalanul teljesültek.
-- **GitLab használat**: Minden fejlesztési és tesztelési feladat megfelelően rögzítésre került GitLab-ban.
+- **GitLab használat**: Minden fejlesztési és tesztelési feladat megfelelően rögzítésre került GitLab-on.
 - **Menedzsment és nyomon követés**: Az eltérések minimálisak voltak, és a ráfordítások a vállalható kereteken belül maradtak.
 
 ---
