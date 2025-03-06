@@ -164,7 +164,7 @@ A meetingekről minden esetben memo készül, amelyet issue-ként teszünk elér
 #### 2. Mérföldkő
 - **2.1** Tesztelési toolok felkutatása és beüzemelése  
 - **2.2** [[Teszt szcenáriók|Teszt-szcenáriók]] megalkotása  
-- **2.3** [[Főbb tesztelendő területek|Főbb-tesztelendő-területek]] meghatározása  
+- **2.3** [[Főbb tesztelendő területek|Főbb-tesztelendő-területek-a-lefedettségi-tesztelés-során]] meghatározása  
 - **2.4** [Lefedettségi tesztfutások](https://youtu.be/WFp4oRdav2w) logjainak kiértékelése  
 - **2.5** [Performancia tesztfutások](https://youtu.be/WFp4oRdav2w) eredményeinek feldolgozása  
 - **2.6** [[Köztes riport|Köztes-riport]] elkészítése  
